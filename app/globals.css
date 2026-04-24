@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #fff1f7;
+}
+
+::selection {
+  background-color: rgba(236, 72, 153, 0.2);
+  color: #831843;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
